@@ -1,10 +1,10 @@
 # Andrés Gómez
 
-Personal site, served at https://agomezvasq.github.io with GitHub Pages.
+Personal site, served at https://byandr.es with GitHub Pages.
 
 ![The home page, with a card for each project](screenshot.jpg)
 
-Each project lives in its own repository and appears at agomezvasq.github.io/<repository>.
+Each project lives in its own repository and appears at byandr.es/<repository>.
 
 ---
 
